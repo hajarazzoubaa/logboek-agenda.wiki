@@ -6,13 +6,13 @@ De benaming voor een bepaald evenement, taak, afspraak, herinnering of feestdag.
 ### datum:
 De datum is een tijdsaanduiding die bestaat uit een jaar, een maand en een dag uit die maand.
 
-### * dag:
+ * dag:
 Een dag uit een maand. Het bestaat uit 24 uur.
 
-### * maand:
+ * maand:
 Een maand uit een jaar. Het bestaat uit 30, 29 of 31 dagen.
 
-### * jaar:
+* jaar:
 Een periode van twaalf maanden
 
 ### tijdstip:
@@ -21,19 +21,19 @@ Het specifieke uur en minuut van een activiteit.
 ### categorieën:
 De soort activiteit dat je wilt inplannen of wilt verplaatsen in de agenda.
 
-### * evenement:
+ * evenement:
 Een gebeurtenis die verplaatsbaar is en waarbij muziek, kunst, cultuur, sport, religie, wetenschap of een combinatie van deze centraal staat. 
 
-### * taak:
+ * taak:
 Een opdracht dat je volgens jezelf of andere moet doen.
 
-### * afspraak:
+ * afspraak:
 Een bepaalde tijd en dag dat je met iemand hebt afgesproken.
 
-### * herinnering:
+ * herinnering:
 Een melding om iets niet te vergeten.
 
-### * feestdagen:
+* feestdagen:
 Worden om allerlei redenen ingesteld, bijvoorbeeld omdat er iets gevierd wordt of ter herdenking van een gebeurtenis die ooit op die dag plaatsvond en van groot belang was voor de  geschiedenis.
  
 
