@@ -1,1 +1,1 @@
-![](http://bin10.piustien.net/GIP/Logboek_Examenopdracht%20(1).jpg)
+![](http://bin10.piustien.net/GIP/Logboek_Examenopdracht%20(2).jpg)
