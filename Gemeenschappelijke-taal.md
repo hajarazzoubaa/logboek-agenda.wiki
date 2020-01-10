@@ -36,6 +36,8 @@ Een melding om iets niet te vergeten.
 * feestdagen:
 Worden om allerlei redenen ingesteld, bijvoorbeeld omdat er iets gevierd wordt of ter herdenking van een gebeurtenis die ooit op die dag plaatsvond en van groot belang was voor de  geschiedenis.
  
+* Gebruiker:
+Degene die de agenda invult.
 
 ## Rules
 * Je kan meerdere afspraken, herinneringen, feestdagen, evenementen en taken hebben op één dag.
