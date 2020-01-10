@@ -1,7 +1,7 @@
 # Gemeenschappelijke taal:  (bekijk de definities)
 ## Concepten
 
-### gebeurtenis (categorie):
+### gebeurtenis:
 De soort activiteit dat je wilt inplannen in de agenda.
 
  * evenement:
