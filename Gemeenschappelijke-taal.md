@@ -1,7 +1,6 @@
 # Gemeenschappelijke taal:
 ## Concepten
-### naam:
-De benaming voor een bepaald evenement, taak, afspraak, herinnering of feestdag. 
+
 
 ### datum:
 De datum is een tijdsaanduiding die bestaat uit een jaar, een maand en een dag uit die maand.
