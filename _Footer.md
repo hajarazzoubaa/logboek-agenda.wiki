@@ -1,1 +1,0 @@
-![](bin10.piustien.net/Screenshots/Proefopdracht2_Hoofdpagina.png)
