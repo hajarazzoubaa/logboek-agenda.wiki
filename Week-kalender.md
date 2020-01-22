@@ -1,2 +1,2 @@
-Screenshot:![](http://bin10.piustien.net/Screenshots/Proefopdracht2_weekpagina.jpg)
+Screenshot:![](http://bin10.piustien.net/Screenshots/Proefopdracht2_weekkalender.jpg)
 Lijntekening:
