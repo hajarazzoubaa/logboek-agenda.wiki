@@ -1,5 +1,5 @@
 # Gemeenschappelijke taal:  (bekijk de definities)
-## Concepten
+#### Concepten
 
 ### gebeurtenis:
 De soort activiteit dat je wilt inplannen in de agenda.
